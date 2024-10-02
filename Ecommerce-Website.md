@@ -23,15 +23,15 @@ Key elements:
 
 **Header:** "Add Product" indicates the purpose of the page.
 **Input fields:**
-**Product Title**: Field for entering the product's name.
-**Product Description:** Field for providing a detailed description of the product.
-**Product Price:** Field for entering the product's price.
+* ** Product Title**: Field for entering the product's name.
+* **Product Description:** Field for providing a detailed description of the product.
+* **Product Price:** Field for entering the product's price.
 **Upload Image:** Button or field for selecting an image file to upload as the product's thumbnail.
 **File Explorer:** A window displaying the user's file system, allowing them to choose an image file to upload.
 **Buttons:**
-****Open:**** Button to select the chosen image file.
-**Cancel:** Button to cancel the image selection process.
-**SUBMIT:** Button to submit the product information and image for processing.
+* ****Open:**** Button to select the chosen image file.
+* **Cancel:** Button to cancel the image selection process.
+* **SUBMIT:** Button to submit the product information and image for processing.
 
 ***
 
